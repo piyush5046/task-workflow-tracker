@@ -1,0 +1,22 @@
+/.metadata/
+
+# macOS
+.DS_Store
+
+# Environment variables
+.env
+.env.*
+
+# Node / Frontend
+node_modules/
+dist/
+build/
+
+# Python / Backend
+__pycache__/
+venv/
+.venv/
+
+# IDEs
+.vscode/
+.idea/
